@@ -26,7 +26,7 @@ spec:
             secretKeyRef:
               name: app-secret
               key: db-pass
-        voloumeMounts:
+        volumeMounts:
         - name: vpro-db-data
           mountPath: /var/lib/mysql
       volumes:
